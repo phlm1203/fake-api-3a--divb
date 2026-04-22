@@ -1,0 +1,25 @@
+{
+    "cursos": [
+        {
+            "id": 1,
+            "nome": "Desenvolvimento de Sistemas",
+            "disciplinas": ["Web III", "PAM II", "BD"],
+            "carga-horaria": 1200,
+            "duracao/semestre": "3 semestres" 
+        },
+        {
+            "id": 2,
+            "nome": "Informática",
+            "disciplinas": ["Web III", "PAM II", "BD"],
+            "carga-horaria": 1200,
+            "duracao/semestre": "3 semestres" 
+        },
+        {
+            "id": 3,
+            "nome": "Desenvolvimento de Sistemas",
+            "disciplinas": ["Web III", "PAM II", "BD"],
+            "carga-horaria": 1200,
+            "duracao/semestre": "3 semestres" 
+        }
+    ]
+}
